@@ -1,0 +1,8 @@
+{
+  "name": "ViralHive AI - Autonomous Growth Engine",
+  "description": "A futuristic autonomous growth dashboard that manages social media, outreach, and SEO using a hive of 95 specialized AI agents.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
